@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Huella de Carbono</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="background-glow glow-one"></div>
+    <div class="background-glow glow-two"></div>
+
+    <header class="site-header">
+        <a href="index.html" class="brand">Ciencias y conciencia ambiental</a>
+        <nav class="site-nav">
+            <a href="index.html">Inicio</a>
+            <a href="Ciencias.html">Ciencias</a>
+        </nav>
+    </header>
+    <a href="Ciencias.html" class="mini-back-button">← Volver</a>
+    <main class="secondary-page">
+        <div class="page-shell">
+            <section class="info-card wide-card">
+                <h2 style="color: red;">Huella de carbono en el Estadio El Metropolitano Roberto Melendez</h2>
+                <p>En esta parte vamos a calcular la huella de carbono producida durante un partido del Estadio El Metropolitano Roberto Melendez.</p>
+                <img src="Estadio.jpeg" alt="Huella de carbono" class="info-card-image">
+                <h2 style="color: red;"> ¿Cómo se calculó?</h2>
+                <p style="font-weight: 700; color: #0b5fff; background: #eaf4ff; padding: 10px 14px; border-left: 4px solid #0b5fff; border-radius: 6px;">
+                    Primero dividimos en 3 secciones: <strong>consumo eléctrico, transporte y residuos</strong>, porque fueron las áreas que tomamos en cuenta para calcular la huella de carbono.
+                </p>
+                <h2 style="color: dodgerblue;">Consumo eléctrico</h2>
+                <table class="huella-table">
+                    <thead>
+                        <tr>
+                            <th>Variable</th>
+                            <th>Dato usado</th>
+                            <th>Tipo de dato</th>
+                            
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td contenteditable="true"><p>Asistencia</p></td>
+                            <td contenteditable="true"><p>46.692 espectadores</p></td>
+                            <td contenteditable="true"><p>Dato real publicado por FCF</p></td>
+                            
+                        </tr>
+                        <tr>
+                            <td contenteditable="true"><p>Consumo eléctrico del evento</p></td>
+                            <td contenteditable="true"><p>25.000 kWh</p></td>
+                            <td contenteditable="true"><p>Supuesto académico para partido nocturno con iluminación, sonido y pantallas</p></td>
+                            
+                        </tr>
+                        <tr>
+                            <td contenteditable="true"><p>Factor eléctrico 2024</p></td>
+                            <td contenteditable="true"><p> 0.21742 kg CO₂e/kWh</p></td>
+                            <td contenteditable="true"><p>Dato real de XM convertido desde t CO₂e/MWh</p></td>
+                            
+                        </tr>
+                        <tr>
+                            <td contenteditable="true"><p>Distancia promedio ida y vuelta</p></td>
+                            <td contenteditable="true"><p>14 km por espectador</p></td>
+                            <td contenteditable="true"><p>Supuesto razonable urbano</p></td>
+                            
+                        </tr>
+                        <tr>
+                            <td contenteditable="true"><p>Residuos por espectador</p></td>
+                            <td contenteditable="true"><p> 0.44 kg/espectador</p></td>
+                            <td contenteditable="true"><p>Referencia de eventos deportivos internacionales</p></td>
+                        </tr>
+                    </tbody>
+                </table>
+                <h2 style="color: red;">Fórmula</h2>
+                <p class="formula-highlight">Emisiones = consumo eléctrico × factor de emisión</p>
+                <table class="huella-result">
+                    <tbody>
+                        <tr>
+                            <th>Resultado</th>
+                            <td>25.000 kWh × 0.21742 kg CO₂e/kWh = 5.435,5 kg CO₂e</td>
+                        </tr>
+                    </tbody>
+                </table>
+                  <h2 style="color: brown;">Medio de transporte</h2>
+                <table class="huella-table">
+                    <thead>
+                        <tr>
+                            <th>Medio de transporte</th>
+                            <th>% de asistentes personas</th>
+                            <th>Personas</th>
+                             <th>Factor usado</th>
+                            
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td contenteditable="true"><p>Bus o Transmetro</p></td>
+                            <td contenteditable="true"><p>45%</p></td>
+                            <td contenteditable="true"><p>21.011</p></td>
+                             <td contenteditable="true"><p>0.103 kg CO₂e/pasajero-km</p></td>
+                            
+                        </tr>
+                        <tr>
+                            <td contenteditable="true"><p>Auto compartido</p></td>
+                            <td contenteditable="true"><p>35%</p></td>
+                            <td contenteditable="true"><p>16.354</p></td>
+                             <td contenteditable="true"><p>0.17067 kg CO₂e/pasajero-km</p></td>
+                            
+                        </tr>
+                        <tr>
+                            <td contenteditable="true"><p>Taxi o auto con 2 personas</p></td>
+                            <td contenteditable="true"><p>15%</p></td>
+                            <td contenteditable="true"><p>7.004</p></td>
+                            <td contenteditable="true"><p>0.17067 kg CO₂e/pasajero-km</p></td>
+                        </tr>
+                        <tr>
+                            <td contenteditable="true"><p>Caminata u otro medio sin emision directa</p></td>
+                            <td contenteditable="true"><p>5%</p></td>
+                            <td contenteditable="true"><p>2.335</p></td>
+                            <td contenteditable="true"><p>0 kg CO₂e/pasajero-km</p></td>
+                        </tr>
+                    </tbody>
+                </table>
+                <h2 style="color: black;">Distancia promedio considerada: 14 km ida y vuelta</h2>
+                <table class="huella-table">
+                    <thead>
+                        <tr>
+                            <th>Transporte</th>
+                            <th>Procedimiento</th>
+                            <th>Emision aproximada (kg CO₂e)</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td contenteditable="true"><p>Bus o Transmetro</p></td>
+                            <td contenteditable="true"><p>21.011 personas × 14 km × 0,103</p></td>
+                            <td contenteditable="true"><p>30.296,86 kg CO₂e</p></td>
+                            
+                        </tr>
+                        <tr>
+                            <td contenteditable="true"><p>Auto compartido</p></td>
+                            <td contenteditable="true"><p>(16.342 personas ÷ 3 ocupantes) × 14 km × 0,17067</p></td>
+                            <td contenteditable="true"><p>13.020,62 kg CO₂e</p></td>
+                            
+                        </tr>
+                        <tr>
+                            <td contenteditable="true"><p>Taxi o auto con 2 personas</p></td>
+                            <td contenteditable="true"><p> (7.004 personas ÷ 2 ocupantes) × 14 km × 0,17067</p></td>
+                            <td contenteditable="true"><p>8.367,92 kg CO₂e</p></td>
+            
+                        </tr>
+                        <tr>
+                            <td contenteditable="true"><p>Caminata u otro medio sin emision directa</p></td>
+                            <td contenteditable="true"><p>2.355 personas x 14 km x 0</p></td>
+                            <td contenteditable="true"><p>0 kg CO₂e</p></td>
+            
+                        </tr>
+                        <h2 style="color: red;">Fórmula</h2>
+                <p class="formula-highlight">Emisiones = Bus + Auto + Taxi + Caminata</p>
+                <table class="huella-result">
+                    <tbody>
+                        <tr>
+                            <th>Resultado</th>
+                            <td>230.296,86 + 13.020,62 + 8.367,92 = 51.685,40 kg CO₂e = 51,68 t CO₂e</td>
+                        </tr>
+                    </tbody>
+                </table>
+                <h2 style="color: violet;">Cálculo de emisiones por residuos generados</h2>
+
+                <table class="simple-black-table">
+                    <tbody>
+                        <tr>
+                            <td>Residuos estimados: 0,44 kg por espectador, valor reportado para partidos del Mundial de Alemania 2006 como referencia de evento deportivo.</td>
+                        </tr>
+                        <tr>
+                            <td><p class="formula-highlight">Fórmula 1: Residuos totales = espectadores × residuos por espectador</p></td>
+                        </tr>
+                        <tr>
+                            <td>46.692 × 0,44 = 20.564,48 kg de residuos</td>
+                        </tr>
+                        <tr>
+                            <td><p class="formula-highlight">Fórmula 2: Emisiones por residuos = residuos generados × factor de emisión</p></td>
+                        </tr>
+                        <tr>
+                            <td>Factor usado para convertir residuos a CO₂e: 2,1504 kg CO₂e/kg de residuo, estimado a partir de 0,0768 kg CH₄/kg de residuo y un potencial de calentamiento global de 28 para el metano. Cálculo: 20.564,48 kg × 2,1504 = 44.182,85 kg CO₂e. Conversión a toneladas: 44.182,85 ÷ 1000 = 44,18 t CO₂e.</td>
+                        </tr>
+                    </tbody>
+                </table>
+                <h2 style="color: red;">Total de la huella de carbono</h2>
+                <table class="huella-result">
+                    <tbody>
+                        <tr>
+                            <th>Resultado</th>
+                            <td>5,44 t CO₂e + 51,68 t CO₂e + 44,18 t CO₂e = 101,30 t CO₂e</td>
+                        </tr>
+                    </tbody>
+                </table>
+                <h2>Dato extra</h2>
+                <table class="huella-result">
+                    <tbody>
+                        <tr>
+                            <th>Resultado</th>
+                            <td>101,30 t CO₂e ÷ 46.692 espectadores = 2,17 kg CO₂e por persona</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+        </div>
+    </main>
+</body>
+</html>

@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Análisis Matemático</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="background-glow glow-one"></div>
+    <div class="background-glow glow-two"></div>
+
+    <header class="site-header">
+        <a href="index.html" class="brand">Ciencias y conciencia ambiental</a>
+        <nav class="site-nav">
+            <a href="index.html">Inicio</a>
+            <a href="Ciencias.html">Ciencias</a>
+        </nav>
+    </header>
+
+    <a href="Ciencias.html" class="mini-back-button">← Volver</a>
+    <main class="secondary-page">
+        <div class="page-shell">
+            <section class="info-card wide-card">
+                <h2 style="color: red;">Análisis matemático</h2>
+                <div class="question-table" aria-label="Preguntas de análisis matemático">
+                    <div class="question-item question-one">¿A más exportación mayor deforestación?</div>
+                    <div class="question-item question-two">¿A mayor número de partidos mayor huella de carbono?</div>
+                </div>
+                <div class="explanation-row">
+                    <p class="explanation-text">Para saber esto vamos a utilizar el Coeficiente de Correlación de Pearson (r) y el Coeficiente de Determinación (R²).</p>
+                    <img src="9O3QX.jpg" alt="Imagen relacionada con el análisis matemático" class="explanation-image">
+                </div>
+                <p>El coeficiente de correlación de Pearson (r) mide la fuerza y dirección de la relación lineal entre dos variables cuantitativas.</p>
+                
+                <h2 style="color: blue;">Exportación VS deforestación</h2>
+                <div class="analysis-grid">
+                    <div class="graphs-container">
+                        <div class="graph-item">
+                            <img src="Deforestacion actual.jpeg" alt="Gráfico de exportación vs deforestación" class="analysis-graph">
+                        </div>
+                        <div class="graph-item">
+                            <img src="Exportaciones%20Agromineras.jpeg" alt="Exportaciones agromineras" class="analysis-graph">
+                        </div>
+                    </div>
+                    <div class="formulas-section">
+                        <table class="formula-table">
+                            <tr>
+                                <th>Fórmula</th>
+                                <td>r = Σ(X − X̄)(Y − Ȳ) / √[Σ(X − X̄)² · Σ(Y − Ȳ)²]</td>
+                            </tr>
+                            <tr>
+                                <th>Cálculo</th>
+                                <td>r = -275200000 / √[(21200000) · (6885200000)] ≈ -0.72</td>
+                            </tr>
+                            <tr>
+                                <th>R²</th>
+                                <td>0.5184 (≈ 52%)</td>
+                            </tr>
+                        </table>
+                    </div>
+                <table class="result-table">
+                    <tr>
+                        <th>Interpretación</th>
+                        <td>La correlación negativa (r = -0,72) muestra que, al aumentar las exportaciones, la deforestación tiende a disminuir.</td>
+                    </tr>
+                    <tr>
+                        <th>Explicación</th>
+                        <td>Esto explica aproximadamente el 52% de la variación en la deforestación.</td>
+                    </tr>
+                </table>
+
+                <h2 style="color: green;">Número de Partidos vs. Huella de Carbono</h2>
+                
+                <div class="graphs-container">
+                    <div class="graph-item">
+                        <h4>Número de partidos</h4>
+                        <img src="Numeros de partidos jugados.jpeg" alt="Gráfico de número de partidos vs huella de carbono" class="analysis-graph">
+                    </div>
+                    <div class="graph-item">
+                        <h4>Huella de carbono</h4>
+                        <img src="Toneladas de Carbono.jpeg" alt="Gráfico de huella de carbono" class="analysis-graph">
+                    </div>
+                </div>
+                <div class="formulas-section">
+                    <table class="formula-table">
+                        <tr>
+                            <th>Promedio partidos</th>
+                            <td>X̄ = (10 + 20 + 35 + 52 + 64) / 5 = 36,2</td>
+                        </tr>
+                        <tr>
+                            <th>Promedio carbono</th>
+                            <td>Ȳ = (1200 + 2500 + 4800 + 7100 + 9300) / 5 = 4980</td>
+                        </tr>
+                        <tr>
+                            <th>Sumas</th>
+                            <td>Σ(X−X̄)(Y−Ȳ) = 293020<br>Σ(X−X̄)² = 1972,80<br>Σ(Y−Ȳ)² = 43628000</td>
+                        </tr>
+                        <tr>
+                            <th>Coeficiente r</th>
+                            <td>r = 293020 / √[(1972,80)(43628000)] ≈ 0,999</td>
+                        </tr>
+                        <tr>
+                            <th>R²</th>
+                            <td>0,998 (99,8%)</td>
+                        </tr>
+                    </table>
+                </div>
+                <table class="result-table">
+                    <tr>
+                        <th>Interpretación</th>
+                        <td>La correlación positiva (r = 0,99) muestra que al aumentar el número de partidos, la huella de carbono también aumenta.</td>
+                    </tr>
+                    <tr>
+                        <th>Explicación</th>
+                        <td>Esto explica aproximadamente el 99,8% de la variación en la huella de carbono.</td>
+                    </tr>
+                </table>
+            
+          
+            </section>
+        </div>
+    </main>
+</body>
+</html>
